@@ -1,0 +1,13 @@
+{
+  "app/api.py": "2f9fe7f3ce68a6c3dca064a3c13d86273da0c0e114730a3b9bf003b396a0fd20",
+  "app/support/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "app/support/errors.py": "ce3b7a67a344a59c282e6dce34f178dd047466712697eaa8dbd9cace93fabaf3",
+  "app/support/money.py": "f498773c7642b2a19682b8d71b08cf8f049131ca5e363a2ac111825905b15f5c",
+  "app/support/types.py": "b7f1d8cf0055b91667c72bc1f33a191a85234c7156701eca2993a0499a43024e",
+  "bonus_tests/test_bonus.py": "6c70b5485842eb3d108428e3c630cd9f80f8c46e18d3e3dc56d9b5cbc970198d",
+  "conftest.py": "155c516061e0bfbe0f30e4215d6098c203a0fa0f7201afd88fe9de9b1459bddc",
+  "pytest.ini": "0a7768bbb53a890047c800347d2a817bbcc0294dfa4f48b8457954b5d75a6f5a",
+  "tests/test_contract.py": "24adf300ffffdeaa67d3ed730928a183cd7fb9bf9a6cf2088433e8d172dbbaae",
+  "tests/test_progression.py": "66648a06bcccd59367065f287bb3ea0f29c48a70a4ea25bc03d7aec2dfc096a3",
+  "tests/test_review_contract.py": "d1a10eaf996a9165c04b3cb055dcb6601c1e11b1f7e2c65d56ac96d53ff7c3be"
+}
